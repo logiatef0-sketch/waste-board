@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة المخلفات التفاعلية والمراجعة</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --secondary-color: #388e3c;
+            --bg-color: #f4f9f4;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+        }
+        body {
+            font-family: 'Cairo', Tahoma, sans-serif, Arial;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            direction: rtl;
+            text-align: right;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            background: linear-gradient(135deg, #2e7d32, #66bb6a);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+        }
+        .recycle-step {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            padding: 10px 0;
+        }
+        .step-box {
+            background: #e8f5e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 8px;
+            padding: 10px;
+            min-width: 130px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .step-num {
+            background: #2e7d32;
+            color: white;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .tip {
+            background-color: #fffde7;
+            border-right: 4px solid #fbc02d;
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 0.95em;
+            border-radius: 4px;
+        }
+        ul, ol {
+            padding-right: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .quiz-btn {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-right: 10px;
+            font-size: 0.9em;
+        }
+        .answer-text {
+            display: none;
+            color: #1b5e20;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>لوحة المخلفات التفاعلية والمراجعة</h1>
+        <p>استكشف أسرار المخلفات، إعادة التدوير، وكيف نحافظ على بيئتنا</p>
+    </header>
+
+    <!-- الدورة الأولى: الأرقام -->
+    <div class="card">
+        <h2>📊 الدورة الأولى: الأرقام</h2>
+        <ul>
+            <li><strong>21-27 مليون طن:</strong> إجمالي المخلفات البلدية في مصر سنوياً (تقدير 2024).</li>
+            <li><strong>2 مليار طن:</strong> مخلفات بلدية في العالم (حسب البنك الدولي).</li>
+            <li><strong>توزيع مكونات القمامة:</strong> 56% مخلفات عضوية، 24% قابلة للتدوير، 20% أخرى.</li>
+        </ul>
+        <h3>مخلفات أسرتك اليومية والسنوية:</h3>
+        <table>
+            <tr>
+                <th>عدد الأفراد</th>
+                <th>كجم يومياً (ريف)</th>
+                <th>كجم سنوياً (ريف)</th>
+                <th>كجم يومياً (مدينة)</th>
+                <th>كجم سنوياً (مدينة)</th>
+            </tr>
+            <tr><td>1</td><td>0.4</td><td>143</td><td>0.7</td><td>255</td></tr>
+            <tr><td>2</td><td>0.8</td><td>286</td><td>1.4</td><td>511</td></tr>
+            <tr><td>3</td><td>1.2</td><td>429</td><td>2.1</td><td>766</td></tr>
+            <tr><td>4</td><td>1.6</td><td>572</td><td>2.8</td><td>1022</td></tr>
+            <tr><td>5</td><td>2.0</td><td>715</td><td>3.5</td><td>1278</td></tr>
+            <tr><td>6</td><td>2.4</td><td>858</td><td>4.2</td><td>1533</td></tr>
+            <tr><td>7</td><td>2.8</td><td>1002</td><td>4.9</td><td>1788</td></tr>
+            <tr><td>8</td><td>3.2</td><td>1145</td><td>5.6</td><td>2044</td></tr>
+        </table>
+    </div>
+
+    <!-- الدورة الثانية: تحدي الفرز -->
+    <div class="card">
+        <h2>🗑️ الدورة الثانية: تحدي الفرز</h2>
+        <p>أين نضع كل قطعة من المخلفات؟</p>
+        <ul>
+            <li>🌱 <strong>عضوي:</strong> قشر موز، خضار، خبز قديم، بقايا أكل.</li>
+            <li>📄 <strong>ورق:</strong> جرائد، كراتين، ورق كراسات.</li>
+            <li>🥤 <strong>بلاستيك ومعادن:</strong> زجاجات مياه، علب صفيح، أكواب بلاستيك.</li>
+        </ul>
+    </div>
+
+    <!-- الدورة الثالثة: رحلة إعادة التدوير -->
+    <div class="card">
+        <h2>♻️ الدورة الثالثة: رحلة إعادة التدوير</h2>
+        
+        <h3>1. البلاستيك</h3>
+        <div class="recycle-step">
+            <div class="step-box"><span class="step-num">1</span><br>نجمع الزجاجات</div>
+            <div class="step-box"><span class="step-num">2</span><br>نفرزها حسب النوع</div>
+            <div class="step-box"><span class="step-num">3</span><br>نغسلها ونقطعها رقائق</div>
+            <div class="step-box"><span class="step-num">4</span><br>نصهرها إلى حبيبات</div>
+            <div class="step-box"><span class="step-num">5</span><br>نصنع منتجاً جديداً</div>
+        </div>
+        <div class="tip">💡 <strong>فكرة للبيت:</strong> ألياف تصنع ملابس وحقائب، أو حوّل الزجاجة إلى إصيص زرع أو علبة أقلام.</div>
+
+        <h3>2. الورق</h3>
+        <div class="recycle-step">
+            <div class="step-box"><span class="step-num">1</span><br>نجمع الورق</div>
+            <div class="step-box"><span class="step-num">2</span><br>نفتته مع الماء إلى عجينة</div>
+            <div class="step-box"><span class="step-num">3</span><br>ننظف الأحبار والشوائب</div>
+            <div class="step-box"><span class="step-num">4</span><br>نضغط ونجفف</div>
+            <div class="step-box"><span class="step-num">5</span><br>لفات ورق جديدة</div>
+        </div>
+        <div class="tip">💡 <strong>فكرة للبيت:</strong> كراسات وكراتين جديدة، اصنع صناديق هدايا من الكراتين القديمة.</div>
+
+        <h3>3. الزجاج</h3>
+        <div class="recycle-step">
+            <div class="step-box"><span class="step-num">1</span><br>نجمع الزجاج حسب اللون</div>
+            <div class="step-box"><span class="step-num">2</span><br>نسحقه</div>
+            <div class="step-box"><span class="step-num">3</span><br>نصهره في الفرن</div>
+            <div class="step-box"><span class="step-num">4</span><br>نشكّله</div>
+            <div class="step-box"><span class="step-num">5</span><br>زجاجات جديدة</div>
+        </div>
+        <div class="tip">💡 <strong>فكرة للبيت:</strong> زجاج جديد بنفس الجودة، استخدم البرطمانات لتخزين الطعام والتوابل.</div>
+
+        <h3>4. المعادن</h3>
+        <div class="recycle-step">
+            <div class="step-box"><span class="step-num">1</span><br>نجمع العلب</div>
+            <div class="step-box"><span class="step-num">2</span><br>نفصلها بالمغناطيس</div>
+            <div class="step-box"><span class="step-num">3</span><br>نضغطها ونصهرها</div>
+            <div class="step-box"><span class="step-num">4</span><br>نصبّها في قوالب</div>
+            <div class="step-box"><span class="step-num">5</span><br>منتجات معدنية جديدة</div>
+        </div>
+        <div class="tip">💡 <strong>فكرة للبيت:</strong> قطع غيار وأدوات جديدة، اجعل العلب حاملات أقلام ملونة.</div>
+
+        <h3>5. العضوي</h3>
+        <div class="recycle-step">
+            <div class="step-box"><span class="step-num">1</span><br>نجمع بقايا الطعام</div>
+            <div class="step-box"><span class="step-num">2</span><br>نخلطها مع أوراق جافة</div>
+            <div class="step-box"><span class="step-num">3</span><br>نرطّبها ونقلّبها</div>
+            <div class="step-box"><span class="step-num">4</span><br>تتخمر أسابيع</div>
+            <div class="step-box"><span class="step-num">5</span><br>نحصل على سماد</div>
+        </div>
+        <div class="tip">💡 <strong>فكرة للبيت:</strong> سماد طبيعي للنباتات، اصنع كومبوست منزلياً في وعاء بغطاء.</div>
+    </div>
+
+    <!-- الدورة الرابعة: كم تحتاج لتتحلل ؟ -->
+    <div class="card">
+        <h2>⏳ الدورة الرابعة: كم تحتاج لتتحلل؟</h2>
+        <ul>
+            <li>🍌 <strong>قشر موز:</strong> من 2 إلى 5 أسابيع.</li>
+            <li>📰 <strong>جريدة:</strong> من شهرين إلى 3 شهور.</li>
+            <li>🥫 <strong>علبة صفيح:</strong> حوالي 50 سنة.</li>
+            <li>🛍️ <strong>كيس بلاستيك:</strong> من 20 إلى 100 سنة.</li>
+            <li>🍼 <strong>زجاجة بلاستيك:</strong> حوالي 400 إلى 500 سنة.</li>
+            <li>🍾 <strong>زجاجة زجاج:</strong> أكثر من 1000 سنة.</li>
+        </ul>
+    </div>
+
+    <!-- الدورة الخامسة: التحدي الكبير -->
+    <div class="card">
+        <h2>🎯 الدورة الخامسة: التحدي الكبير (المراجعة)</h2>
+        <ol>
+            <li><strong>ما هو المخلف العضوي؟</strong> <button class="quiz-btn" onclick="this.nextElementSibling.style.display='inline'">أظهر الإجابة</button><span class="answer-text">قشر برتقال (ب)</span></li>
+            <li><strong>ماذا تفعل بالإلكترونيات/المخلفات القديمة؟</strong> <button class="quiz-btn" onclick="this.nextElementSibling.style.display='inline'">أظهر الإجابة</button><span class="answer-text">تسلمها لمكان تجميع خاص (ج)</span></li>
+            <li><strong>ما هو المخلف الذي يتحلل أسرع؟</strong> <button class="quiz-btn" onclick="this.nextElementSibling.style.display='inline'">أظهر الإجابة</button><span class="answer-text">قشر الموز (ب)</span></li>
+            <li><strong>تصنيف زجاجة بلاستيك:</strong> <button class="quiz-btn" onclick="this.nextElementSibling.style.display='inline'">أظهر الإجابة</button><span class="answer-text">بلاستيك / قابل للتدوير (ب)</span></li>
+            <li><strong>ماذا تعني Reuse؟</strong> <button class="quiz-btn" onclick="this.nextElementSibling.style.display='inline'">أظهر الإجابة</button><span class="answer-text">أعد الاستخدام (أ)</span></li>
+            <li><strong>بديل الكيس البلاستيك؟</strong> <button class="quiz-btn" onclick="this.nextElementSibling.style.display='inline'">أظهر الإجابة</button><span class="answer-text">كيس قماش (أ)</span></li>
+        </ol>
+    </div>
+</div>
+
+</body>
+</html>
